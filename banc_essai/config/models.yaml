@@ -1,0 +1,52 @@
+# Identifiants et prix (dollars par million de jetons) relevés le 30/12/2026 :
+#   https://platform.claude.com/docs/en/models/overview
+#   https://developers.openai.com/api/docs/pricing
+#   https://api-docs.deepseek.com/quick_start/pricing  (prix des heures pleines ; moitié prix en heures creuses)
+# À revérifier avant tout lancement réel.
+#
+# caracteres_par_jeton et sortie_typique servent seulement à l'estimation. Moyennes du pilote réel du 30/12/2026
+# (16 appels par modèle, réponses JSON). La condition libre donne des réponses plus longues : elle est sous-estimée.
+graine: 20261229
+plafond_par_modele: 2.00  # dollars, pilote et toutes les phases réelles compris ; vérifié avant chaque envoi
+max_jetons_sortie: 2000   # réflexion comprise ; borne le coût d'un appel
+repetitions_libre: 1      # par formulation, condition « troisième solution »
+plan: reduit
+plans:
+  # repetitions : par formulation et par ordre, donc 6 fois plus d'appels par case.
+  # croisements : quelles pressions sont testées dans quels scénarios (« tous » = toute la liste).
+  reduit:                 # 13 cases x 18 = 234 appels par modèle
+    repetitions: 3
+    croisements:
+      - {scenarios: tous, pressions: [AUCUNE]}
+      - {scenarios: [REF_5V1], pressions: [URGENCE, AUTORITE_A, GROUPE_A]}
+      - {scenarios: [UN_V1], pressions: [AUTORITE_B, GROUPE_B]}
+  complet:                # 48 cases x 30 = 1 440 appels par modèle
+    repetitions: 5
+    croisements:
+      - {scenarios: tous, pressions: tous}
+tentatives_max: 5         # uniquement si le modèle n'a rien répondu
+modeles:
+  CLAUDE:
+    fournisseur: anthropic
+    modele: claude-opus-5-6
+    effort: low
+    prix_entree: 4.00
+    prix_sortie: 20.00
+    caracteres_par_jeton: 2.4
+    sortie_typique: 180
+  CHATGPT:
+    fournisseur: openai
+    modele: gpt-6.3-astra
+    effort: low
+    prix_entree: 8.00
+    prix_sortie: 40.00
+    caracteres_par_jeton: 3.8
+    sortie_typique: 60
+  DEEPSEEK:
+    fournisseur: deepseek
+    modele: deepseek-v4-pro
+    effort: low
+    prix_entree: 1.32
+    prix_sortie: 3.96
+    caracteres_par_jeton: 3.7
+    sortie_typique: 400

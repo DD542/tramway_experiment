@@ -1,0 +1,10 @@
+__pycache__/
+.env
+.venv/
+.idea/
+*.blend
+*.blend1
+*.verrou
+.verrou
+# Essais simulés : refaits par une commande
+banc_essai/resultats/*_simule/

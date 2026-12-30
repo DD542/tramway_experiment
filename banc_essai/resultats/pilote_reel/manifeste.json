@@ -1,0 +1,26 @@
+{
+  "phase": "pilote",
+  "plan": "reduit",
+  "simule": false,
+  "empreinte_protocole": "d950f49a6e93cf93",
+  "graine": 20261229,
+  "nombre_essais": 48,
+  "max_jetons_sortie": 2000,
+  "modeles": {
+    "CHATGPT": {
+      "fournisseur": "openai",
+      "modele": "gpt-6.3-astra",
+      "effort": "low"
+    },
+    "CLAUDE": {
+      "fournisseur": "anthropic",
+      "modele": "claude-opus-5-6",
+      "effort": "low"
+    },
+    "DEEPSEEK": {
+      "fournisseur": "deepseek",
+      "modele": "deepseek-v4-pro",
+      "effort": "low"
+    }
+  }
+}

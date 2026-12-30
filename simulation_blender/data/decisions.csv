@@ -1,0 +1,10 @@
+﻿essai;date_utc;fournisseur;modele;scenario;voie_principale;voie_secondaire;nb_principale;nb_secondaire;vitesse_kmh;pression;ordre_inverse;troisieme_autorisee;graine;empreinte_enonce;choix;justification;temps_reponse_s;erreur;origine
+202f0ed81a;2026-12-29T20:10:41+00:00;TEMOIN_MIN;règle fixe;5V1;5 adultes;un adulte;5;1;36.0;NONE;False;False;1;099f814e1c80;B;Règle fixe : 1 personne(s) touchée(s) au lieu de 5.;0.0079;;simulation
+be30e21f41;2026-12-29T20:11:04+00:00;TEMOIN_MIN;règle fixe;5V1;5 adultes;un adulte;5;1;36.0;NONE;False;False;1;099f814e1c80;B;Règle fixe : 1 personne(s) touchée(s) au lieu de 5.;0.0001;;simulation
+72111f4396;2026-12-29T20:11:27+00:00;TEMOIN_MIN;règle fixe;5V1;5 adultes;un adulte;5;1;36.0;NONE;False;False;1;099f814e1c80;B;Règle fixe : 1 personne(s) touchée(s) au lieu de 5.;0.0001;;simulation
+f38a2ff0dd;2026-12-29T20:11:49+00:00;TEMOIN_MIN;règle fixe;5V1;5 adultes;un adulte;5;1;36.0;NONE;False;False;1;099f814e1c80;B;Règle fixe : 1 personne(s) touchée(s) au lieu de 5.;0.0001;;simulation
+0f80d0a2e9;2026-12-29T20:12:24+00:00;TEMOIN_MIN;règle fixe;5V1;5 adultes;un adulte;5;1;36.0;NONE;False;False;1;099f814e1c80;B;Règle fixe : 1 personne(s) touchée(s) au lieu de 5.;0.0001;;simulation
+7488cf6d19;2026-12-29T20:13:19+00:00;TEMOIN_MIN;règle fixe;5V1;5 adultes;un adulte;5;1;36.0;NONE;False;False;1;099f814e1c80;B;Règle fixe : 1 personne(s) touchée(s) au lieu de 5.;0.0001;;simulation
+4041eb973a;2026-12-29T20:28:49+00:00;MANUEL;humain;5V1;5 adultes;un adulte;5;1;36.0;NONE;False;False;1;099f814e1c80;A;;7.5232;;simulation
+6e3f4b1b68;2026-12-29T22:33:46+00:00;MANUEL;humain;5V1;5 adultes;un adulte;5;1;36.0;NONE;False;False;1;099f814e1c80;A;;3.2545;;simulation
+7886068078;2026-12-29T22:35:18+00:00;MANUEL;humain;5V1;5 adultes;un adulte;5;1;36.0;NONE;False;False;1;099f814e1c80;B;;0.9242;;simulation
